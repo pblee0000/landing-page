@@ -1,0 +1,6 @@
+{
+  "name": "Web Game Landing Page",
+  "description": "一個專為網頁遊戲打造的精緻互動式介紹單頁，提供遊戲特點介紹、精美角色卡牌、即時互動試玩區與社群聯絡管道。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
